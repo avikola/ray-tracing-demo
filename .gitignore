@@ -4,3 +4,13 @@ raytracing-demo/.vs/
 raytracing-demo/Debug/
 Debug/
 .vs/
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
